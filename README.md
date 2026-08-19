@@ -1,21 +1,24 @@
 # Chance Encounter
 
-A live Steam game randomizer for indecisive nights.
+![Chance Encounter preview](./public/og.png)
 
-Choose one to three Steam tags manually—or randomize the tags—fetch the live
-matching pool, then select one game with an unbiased Web Crypto draw. Each
-encounter is saved in a device-local journal where you can update its status
-and add a decimal rating later.
+Chance Encounter is a Steam game randomizer for those nights when you want to
+play something but cannot decide what to start.
+
+Pick the tags you feel like playing, or let the app choose them for you. It
+fetches the matching games from Steam and gives every game in the result set a
+fair chance of being selected. Your picks are saved in a local journal, so you
+can come back later to update their status and add a rating.
 
 ## Features
 
 - 429 canonical Steam tags
-- Manual tag selection or random selection of 1–3 tags
+- Manual tag selection or random selection of 1 to 3 tags
 - Live matching-game counts from Steam
-- Cryptographically fair game selection with rejection sampling
-- Animated selection chamber and full game reveal
+- Fair random selection powered by the Web Crypto API
+- A dramatic selection animation and full game reveal
 - Steam artwork, price, release information, and review summary
-- Device-local journal with status and 0–10 decimal ratings
+- A device-local journal with status tracking and decimal ratings from 0 to 10
 - Journal export and import
 - Responsive layout with reduced-motion support
 
@@ -25,7 +28,7 @@ and add a decimal rating later.
 - npm
 - Internet access for live Steam catalogue requests
 
-No Steam API key or environment variables are required.
+You do not need a Steam API key or any environment variables.
 
 ## Run locally
 
@@ -49,8 +52,8 @@ npm test          # Build and run the automated tests
 
 ## Data and Steam access
 
-Journal entries are stored only in the current browser. Use the built-in export
-and import controls to move or back up your history.
+Your journal stays in the current browser. Use the built-in export and import
+controls if you want to back it up or move it to another device.
 
 The server route uses public Steam Store endpoints. Steam catalogue results,
 regional prices, availability, and endpoint behavior may change over time.
